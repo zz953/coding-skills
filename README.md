@@ -1,6 +1,6 @@
-# Codex Skills
+# Coding Skills
 
-A collection of skills for Codex. Each skill has its own directory with a `SKILL.md` entry point.
+A collection of skills for AI Coding Agents. Each skill has its own directory with a `SKILL.md` entry point.
 
 | Skill | Command | What it does |
 | --- | --- | --- |
@@ -8,13 +8,13 @@ A collection of skills for Codex. Each skill has its own directory with a `SKILL
 
 ## Install Find Picture
 
-Open the [Find Picture directory](skills/find-picture/) on GitHub and copy its URL. Enter the following in Codex:
+Open the [Find Picture directory](skills/find-picture/) on GitHub and copy its URL. Enter the following in AI Coding Agents:
 
 ```text
 Use $skill-installer to install this skill from GitHub: <paste the directory URL here>
 ```
 
-Restart Codex after installation, then invoke `$find-picture`. See [OpenAI's skill installation instructions](https://github.com/openai/skills/blob/main/README.md).
+Restart AI Coding Agents after installation, then invoke `$find-picture`. See [OpenAI's skill installation instructions](https://github.com/openai/skills/blob/main/README.md).
 
 ## Example
 
@@ -27,4 +27,4 @@ scanned automatically and what you reviewed manually.
 
 Provide the source folder, reference photos or other clues, and the destination folder. Mention any photos you have already confirmed or ruled out.
 
-Codex needs access to the local photo files. For large batches, it can use a local tool such as [RapidOCR](https://github.com/RapidAI/RapidOCR). Obscured bibs and distant subjects may require manual review. Find Picture reports what it checked and which candidates still need confirmation.
+AI Coding Agents needs access to the local photo files. For large batches, it can use a local tool such as [RapidOCR](https://github.com/RapidAI/RapidOCR). Obscured bibs and distant subjects may require manual review. Find Picture reports what it checked and which candidates still need confirmation.
